@@ -79,4 +79,4 @@ Para configurar que el bot se ejecute de forma desatendida a una hora específic
 
 ## Créditos
 
-Basado en el [proyecto original](https://github.com/delacruzcrispingabriel-ui/bot-burrita-uni), con autoría original de Jean Paul Tomas Beltran Mendoza.
+Basado en el [proyecto original](https://github.com/TheJP1410/bot-burrita-uni.git), 
