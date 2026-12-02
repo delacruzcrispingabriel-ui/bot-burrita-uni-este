@@ -1,0 +1,20 @@
+{
+  "formUrl": "https://docs.google.com/forms/d/e/ID_DEL_FORMULARIO/viewform",
+  "whatsappChat": "",
+  "chromePath": "",
+  "refreshIntervalMs": 1000,
+  "maxWaitMinutes": 30,
+  "autoShutdownAfterSuccess": false,
+  "shutdownDelaySeconds": 60,
+  "discordWebhookUrl": "",
+  "formData": {
+    "correoElectronico": "TU_CORREO@uni.pe",
+    "apellidoPaterno": "TU APELLIDO PATERNO",
+    "apellidoMaterno": "TU APELLIDO MATERNO",
+    "nombres": "TU PRIMER NOMBRE",
+    "codigoAlumno": "20260123A",
+    "facultad": "TEXTO EXACTO DE LA OPCIÓN",
+    "numeroCelular": "921247828",
+    "genero": "varon"
+  }
+}
